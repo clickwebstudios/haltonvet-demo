@@ -104,3 +104,16 @@ section{padding:68px 0}.burger{display:block}
 .links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--bg);flex-direction:column;align-items:flex-start;padding:20px 28px 28px;border-bottom:1px solid var(--line);gap:16px}
 .links.open{display:flex}.topbar .hide{display:none}}
 @media(max-width:560px){.cards{grid-template-columns:1fr}footer .g{grid-template-columns:1fr}}
+.reviews{columns:3;column-gap:22px}.reviews .quote{break-inside:avoid;margin-bottom:22px;padding:28px}
+.reviews .quote p{font-size:.98rem;margin:12px 0 16px}
+.reviews .quote small{display:block;color:var(--mute);font-size:.78rem;margin-top:2px}
+.ticks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:16px 36px;margin-top:36px}
+.ticks li{position:relative;padding-left:32px;color:var(--mute);font-size:.98rem}
+.ticks li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:2px solid var(--clay);border-bottom:2px solid var(--clay);transform:rotate(-45deg)}
+.ticks b{color:var(--forest2);font-weight:600}
+.faq{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.faq a{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:.25s}
+.faq a:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(34,55,49,.35)}
+.faq p{color:var(--mute);font-size:.94rem;line-height:1.55}.faq em{font-style:normal;color:var(--clay);font-weight:600;font-size:.9rem;margin-top:auto}
+.cinfo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media(max-width:960px){.reviews{columns:1}.ticks,.faq,.cinfo{grid-template-columns:1fr}}
